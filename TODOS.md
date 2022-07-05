@@ -1,0 +1,1 @@
+Le cose che dovremo fare per il sito, raccolta in un documento in markdown qui:
